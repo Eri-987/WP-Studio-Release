@@ -1,0 +1,20 @@
+name: 바라는 것
+description: 있으면 좋겠다 싶은 것을 알려 주세요
+title: "[제안] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 무엇이 있으면 좋을까요
+      description: 어떤 때 필요한지도 같이 적어 주세요.
+    validations:
+      required: true
+  - type: upload
+    id: shots
+    attributes:
+      label: 스크린샷
+      description: 눌러서 고르거나 끌어다 놓으세요. 여러 장도 됩니다. 어느 화면 이야기인지 보여 주시면 알아보기 쉽습니다.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4"

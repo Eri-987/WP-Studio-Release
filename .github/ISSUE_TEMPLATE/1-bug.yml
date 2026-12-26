@@ -1,0 +1,65 @@
+name: 고장 제보
+description: 안 되거나 이상한 것을 알려 주세요
+title: "[고장] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: where
+    attributes:
+      label: 어느 화면인가요
+      options:
+        - 현역마
+        - 유구
+        - 번식빈마
+        - 씨수마
+        - 기수, 조교사
+        - 정보 수정
+        - 산구 스펙, 빈계도
+        - 자동관리
+        - 확장
+        - 설정
+        - 게임 연결이나 실행
+        - 그 밖
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 무엇을 했더니 어떻게 됐나요
+      description: 누른 순서대로 적어 주시면 찾기 쉽습니다.
+      placeholder: |
+        1. 유구 목록에서 세 마리를 고름
+        2. 「SP 79까지 올림」을 누름
+        3. 한 마리만 바뀜
+    validations:
+      required: true
+  - type: upload
+    id: shots
+    attributes:
+      label: 스크린샷
+      description: 눌러서 고르거나 끌어다 놓으세요. 여러 장도 됩니다. 이상한 자리가 보이게 찍어 주시면 가장 좋습니다.
+    validations:
+      required: false
+      accept: ".png,.jpg,.jpeg,.gif,.webp,.mp4"
+  - type: input
+    id: date
+    attributes:
+      label: 게임 날짜
+      description: WP Studio 오른쪽 위에 나옵니다
+      placeholder: 1984년 4월 1주
+  - type: dropdown
+    id: again
+    attributes:
+      label: 다시 해도 그런가요
+      options:
+        - 할 때마다 그렇다
+        - 가끔 그렇다
+        - 한 번만 그랬다
+        - 다시 안 해 봤다
+  - type: checkboxes
+    id: check
+    attributes:
+      label: 확인
+      options:
+        - label: 게임은 Steam판 1.0.4.0입니다
+        - label: WP Studio는 최신판입니다
